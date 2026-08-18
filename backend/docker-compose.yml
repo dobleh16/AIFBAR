@@ -1,0 +1,34 @@
+version: "3.9"
+
+services:
+  backend:
+    build:
+      context: .
+      target: runtime
+    image: aifbar-backend:local
+    container_name: aifbar-backend
+    ports:
+      - "8080:8080"
+    environment:
+      - ENVIRONMENT=development
+      - LOG_LEVEL=DEBUG
+      - PORT=8080
+    env_file:
+      - .env
+    volumes:
+      # Mount app/ for hot reload during development
+      - ./app:/app/app
+    restart: unless-stopped
+
+  # Optional: ngrok tunnel for local WhatsApp webhook testing
+  # Uncomment and set NGROK_AUTHTOKEN in .env to use
+  # ngrok:
+  #   image: ngrok/ngrok:latest
+  #   container_name: aifbar-ngrok
+  #   command: http backend:8080
+  #   environment:
+  #     - NGROK_AUTHTOKEN=${NGROK_AUTHTOKEN}
+  #   ports:
+  #     - "4040:4040"
+  #   depends_on:
+  #     - backend

@@ -1,0 +1,37 @@
+# Secrets & Credentials — NEVER COMMIT
+.env
+.env.*
+*adminsdk*.json
+*service_account*.json
+*service-account*.json
+*credentials*.json
+*.key
+*.pem
+*.secret
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+.venv/
+venv/
+
+# Node & Build
+node_modules/
+dist/
+build/
+.next/
+
+# Testing & Cache
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+*.swp
