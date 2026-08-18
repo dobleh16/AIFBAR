@@ -1,20 +1,20 @@
-# 🤖 AIFBAR — Agente de IA por WhatsApp para Restaurantes (SaaS)
+# AIFBAR — Agente de IA por WhatsApp para Restaurantes (SaaS)
 
 Plataforma SaaS multi-tenant que permite a restaurantes automatizar la toma de pedidos vía WhatsApp mediante un Agente de IA (Claude 3.5 Sonnet con *Tool Calling*), sincronizado en tiempo real con un Panel de Administración Web en React.
 
 ---
 
-## 🌟 Características Principales
+## Características Principales
 
-- 📱 **Atención Conversacional 24/7**: El bot saluda, presenta el menú, resuelve dudas de ingredientes, valida cobertura de domicilio y procesa el pedido en lenguaje natural.
-- 🛠️ **Arquitectura de Agente Determinística**: El LLM decide qué herramienta invocar, pero las reglas de negocio (precios, costos de envío, mínimos de pedido y montos) se ejecutan determinísticamente en el backend.
-- ⚡ **Dashboard en Tiempo Real**: Panel React + TypeScript para dueños de restaurantes con listeners de Firestore (`onSnapshot`) para ver pedidos al instante y cambiar estados (Recibido → En preparación → En camino → Entregado).
-- 👤 **Control de Escalación Humana**: El agente detecta cuando el cliente solicita hablar con una persona o muestra frustración y transfiere el chat al dashboard con alertamiento en vivo.
-- 🔒 **Seguridad & Multi-Tenant**: Autenticación Google (Firebase Auth), validación de firmas `HMAC-SHA256` en webhooks de WhatsApp y aislamiento estricto de datos por restaurante.
+- **Atención Conversacional 24/7**: El bot saluda, presenta el menú, resuelve dudas de ingredientes, valida cobertura de domicilio y procesa el pedido en lenguaje natural.
+- **Arquitectura de Agente Determinística**: El LLM decide qué herramienta invocar, pero las reglas de negocio (precios, costos de envío, mínimos de pedido y montos) se ejecutan determinísticamente en el backend.
+- **Dashboard en Tiempo Real**: Panel React + TypeScript para dueños de restaurantes con listeners de Firestore (`onSnapshot`) para ver pedidos al instante y cambiar estados (Recibido → En preparación → En camino → Entregado).
+- **Control de Escalación Humana**: El agente detecta cuando el cliente solicita hablar con una persona o muestra frustración y transfiere el chat al dashboard con alertamiento en vivo.
+- **Seguridad & Multi-Tenant**: Autenticación Google (Firebase Auth), validación de firmas `HMAC-SHA256` en webhooks de WhatsApp y aislamiento estricto de datos por restaurante.
 
 ---
 
-## 🏗️ Arquitectura del Sistema
+## Arquitectura del Sistema
 
 ```
                          ┌─────────────────────────────────┐
@@ -56,7 +56,7 @@ Plataforma SaaS multi-tenant que permite a restaurantes automatizar la toma de p
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 ### Backend
 - **Lenguaje / Framework**: Python 3.11+, FastAPI (Async)
@@ -73,7 +73,7 @@ Plataforma SaaS multi-tenant que permite a restaurantes automatizar la toma de p
 
 ---
 
-## 🚀 Guía de Instalación y Ejecución Local
+## Guía de Instalación y Ejecución Local
 
 ### Prerrequisitos
 - Python 3.11+
@@ -137,7 +137,7 @@ Accede al panel en `http://localhost:5173`.
 
 ---
 
-## 🧪 Pruebas Automatizadas
+## Pruebas Automatizadas
 
 ### Backend (Pytest)
 ```bash
@@ -155,7 +155,7 @@ Valida la compilación estricta de TypeScript y genera los assets de producción
 
 ---
 
-## 🐳 Despliegue en Producción (GCP Cloud Run)
+## Despliegue en Producción (GCP Cloud Run)
 
 El backend cuenta con un `Dockerfile` optimizado multi-stage.
 
@@ -179,12 +179,12 @@ Configura en el panel de Meta Developer tu URL de Webhook:
 
 ---
 
-## 🔒 Nota de Seguridad
+## Nota de Seguridad
 
-⚠️ **IMPORTANTE**: Este repositorio tiene configurado `.gitignore` estricto para prevenir el envío accidental de credenciales, claves de API, tokens de servicio o archivos `.env`. Nunca subas las claves `service_account.json` ni tokens de producción al control de versiones.
+**IMPORTANTE**: Este repositorio tiene configurado `.gitignore` estricto para prevenir el envío accidental de credenciales, claves de API, tokens de servicio o archivos `.env`. Nunca subas las claves `service_account.json` ni tokens de producción al control de versiones.
 
 ---
 
-## 📝 Licencia
+## Licencia
 
 Este proyecto está bajo la Licencia MIT.
